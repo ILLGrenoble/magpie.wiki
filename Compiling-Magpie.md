@@ -1,0 +1,23 @@
+[Back to Contents](Home).
+
+## Paths
+The magnon code consists of the following sub-modules:
+- The basic calculation library can be found in the directory [magpie/tlibs2/libs/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tlibs2/libs/magdyn).
+- The code for the GUI is in the directory [magpie/tools/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools/magdyn).
+- The code for the Python scripting interface can be found in the directory [magpie/tools_py/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools_py/magdyn).
+
+
+## Compiling the *Magpie* GUI as Stand-Alone Program
+- Follow the preliminary steps above.
+- Go to the GUI's directory: `cd magpie/tools/magdyn/`.
+- Create a "build" directory: `mkdir build && cd build`.
+- Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
+- The stand-alone program can be launched via `./takin_magdyn`.
+
+
+## Compiling the *Magpie* Python Package
+- Follow the preliminary steps above.
+- Go to the module's directory: `cd magpie/tools_py/magdyn/`.
+- Create a "build" directory: `mkdir build && cd build`.
+- Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
+- Install the *Python* package: `sudo make install`.
