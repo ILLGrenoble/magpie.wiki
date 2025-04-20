@@ -1,3 +1,9 @@
 Welcome to the *Magpie* wiki!
 
-The shared *Magpie* and *Takin* documentation can be found [here](https://github.com/ILLGrenoble/takin/wiki).
+## Contents
+1. Setup
+   - [Compiling Magpie](Compiling-Magpie)
+2. Links
+    - [Magpie Code Repository](https://github.com/ILLGrenoble/magpie)
+    - [Takin Code Repository](https://github.com/ILLGrenoble/takin)
+    - [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki)
