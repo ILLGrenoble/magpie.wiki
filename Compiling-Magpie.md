@@ -4,7 +4,7 @@
 The magnon code consists of the following sub-modules:
 - The basic calculation library can be found in the directory [magpie/tlibs2/libs/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tlibs2/libs/magdyn).
 - The code for the GUI is in the directory [magpie/tools/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools/magdyn).
-- The code for the Python scripting interface can be found in the directory [magpie/tools_py/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools_py/magdyn).
+- The code for the *Python* scripting interface can be found in the directory [magpie/tools_py/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools_py/magdyn).
 
 
 ## Preliminary Steps
