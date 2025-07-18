@@ -8,11 +8,11 @@ The magnon code consists of the following sub-modules:
 
 
 ## Preliminary Steps
-Clone the source code repository: `git clone https://github.com/ILLGrenoble/magpie`.
+- Clone the source code repository: `git clone https://github.com/ILLGrenoble/magpie`.
+- If needed, scripts for building the external libraries are available [here](https://github.com/ILLGrenoble/takin/tree/master/setup/externals).
 
 
 ## Compiling the *Magpie* GUI as Stand-Alone Program
-- Follow the preliminary steps above.
 - Go to the GUI's directory: `cd magpie/tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
@@ -20,7 +20,6 @@ Clone the source code repository: `git clone https://github.com/ILLGrenoble/magp
 
 
 ## Compiling the *Magpie* Python Package
-- Follow the preliminary steps above.
 - Go to the module's directory: `cd magpie/tools_py/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
