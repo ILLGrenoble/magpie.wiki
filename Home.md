@@ -1,4 +1,6 @@
-Welcome to the *Magpie* wiki!
+Welcome to the *Magpie* Wiki!
+The main documentation can be found in the [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki).
+
 
 ## Contents
 1. Setup
