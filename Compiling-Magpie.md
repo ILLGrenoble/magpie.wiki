@@ -10,7 +10,7 @@ The magnon code consists of the following sub-modules:
 ## Preliminary Steps
 - Clone the source code repository: `git clone https://github.com/ILLGrenoble/magpie`.
 - Change into the cloned repository: `cd magpie`.
-- External libraries on which *Magpie* depends can be build using `./build_externals.sh`.
+- External libraries on which *Magpie* depends can be built using `./build_externals.sh`.
 
 
 ## Compiling the *Magpie* GUI as Stand-Alone Program
