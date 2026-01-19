@@ -2,10 +2,10 @@
 
 ## Paths
 The magnon code consists of the following sub-modules:
-- The basic calculation library can be found in the directory [magpie/tlibs2/libs/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tlibs2/libs/magdyn).
-- The code for the GUI is in the directory [magpie/tools/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools/magdyn).
-- The code for the *Python* scripting interface can be found in the directory [magpie/tools_py/magdyn](https://github.com/ILLGrenoble/magpie/tree/master/tools_py/magdyn).
-- The code for the *C* programming interface can be found in the directory [magpie/tools_c](https://github.com/ILLGrenoble/magpie/tree/master/tools_c).
+- The basic calculation library can be found in the directory [magpie/tlibs2/libs/magdyn](https://github.com/ILLGrenoble/magpie/tree/main/tlibs2/libs/magdyn).
+- The code for the GUI is in the directory [magpie/tools/magdyn](https://github.com/ILLGrenoble/magpie/tree/main/tools/magdyn).
+- The code for the *Python* scripting interface can be found in the directory [magpie/tools_py/magdyn](https://github.com/ILLGrenoble/magpie/tree/main/tools_py/magdyn).
+- The code for the *C* programming interface can be found in the directory [magpie/tools_c](https://github.com/ILLGrenoble/magpie/tree/main/tools_c).
 
 
 ## Preliminary Steps
@@ -32,4 +32,4 @@ The magnon code consists of the following sub-modules:
 - Go to the module's directory: `cd tools_c`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the *C* library: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
-- Please see the [test programs](https://github.com/ILLGrenoble/magpie/tree/master/tools_c/tests) on how to use the *C* interface.
+- Please see the [test programs](https://github.com/ILLGrenoble/magpie/tree/main/tools_c/tests) on how to use the *C* interface.
