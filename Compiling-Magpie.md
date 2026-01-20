@@ -9,6 +9,8 @@ The magnon code consists of the following sub-modules:
 
 
 ## Preliminary Steps
+- *Magpie* needs a C++20 compatible compiler, for example [g++](https://gcc.gnu.org) or [clang++](https://clang.llvm.org).
+- Please install the [Boost C++ libraries](https://www.boost.org) as well as [Qt6](https://www.qt.io), preferably from your system's package manager.
 - Clone the source code repository: `git clone https://github.com/ILLGrenoble/magpie`.
 - Change into the cloned repository: `cd magpie`.
 - External libraries on which *Magpie* depends can be built using `./build_externals.sh`.
