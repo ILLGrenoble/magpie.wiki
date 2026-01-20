@@ -9,7 +9,7 @@ The magnon code consists of the following sub-modules:
 
 
 ## Preliminary Steps
-- *Magpie* needs a C++20 compatible compiler, for example [g++](https://gcc.gnu.org) or [clang++](https://clang.llvm.org).
+- *Magpie* needs a C++20 compatible compiler, for example [g++](https://gcc.gnu.org) or [clang++](https://clang.llvm.org), as well as [gfortran](https://gcc.gnu.org/wiki/GFortran).
 - Please install development versions of the following libraries, preferably using your system's package manager:
   - [Boost](https://www.boost.org) and Boost-Python,
   - [Qt6](https://www.qt.io),
