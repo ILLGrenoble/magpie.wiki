@@ -24,9 +24,9 @@ The magnon code consists of the following sub-modules:
 ### Example: Fedora
 For [Fedora](https://www.fedoraproject.org), run the following commands:
 ```
-sudo dnf install clang cmake boost-devel boost-python3 swig \
-    hdf5-devel qhull-devel lapack-devel root-minuit2 \
-    qt6-qtbase-devel qt6-qtsvg-devel qcustomplot-qt6-devel
+sudo dnf install git wget cmake clang boost-devel boost-python3 \
+    qt6-qtbase-devel qt6-qtsvg-devel qcustomplot-qt6-devel \
+    swig lapack-devel hdf5-devel qhull-devel root-minuit2
 
 git clone https://github.com/ILLGrenoble/magpie
 cd magpie
@@ -37,8 +37,8 @@ cd magpie
 ### Example: Ubuntu
 For [Ubuntu](https://ubuntu.com), run the following commands:
 ```
-sudo apt install git cmake g++ libboost-all-dev \
-    gemmi gemmi-dev qt6-tools-dev qt6-svg-dev \
+sudo apt install git wget cmake g++ libboost-all-dev \
+    qt6-tools-dev qt6-svg-dev gemmi gemmi-dev \
     swig liblapacke-dev libhdf5-dev
 
 git clone https://github.com/ILLGrenoble/magpie
