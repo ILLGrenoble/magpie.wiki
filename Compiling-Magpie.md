@@ -23,7 +23,7 @@ The general steps to build *Magpie* for all operating systems are described here
 - External libraries on which *Magpie* depends can be built using `./build_externals.sh`.
 
 
-### Building on Ubuntu
+### 🐧 Building on Ubuntu
 For [Ubuntu](https://ubuntu.com), run the following commands:
 ```
 sudo apt install git wget cmake g++ libboost-all-dev swig \
@@ -35,7 +35,7 @@ cd magpie
 ```
 
 
-### Building on Fedora
+### 🐧 Building on Fedora
 For [Fedora](https://www.fedoraproject.org), run the following commands:
 ```
 sudo dnf install git wget cmake clang boost-devel boost-python3 \
@@ -48,7 +48,7 @@ cd magpie
 ```
 
 
-### Building on Mac
+### 🍎 Building on Mac
 Install [Homebrew](https://brew.sh) and run the following commands:
 ```
 brew install git wget cmake llvm gcc boost boost-python3 python \
