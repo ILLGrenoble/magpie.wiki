@@ -51,16 +51,14 @@ cd magpie
 
 ## Compiling the *Magpie* GUI as Stand-Alone Program
 - Go to the GUI's directory: `cd tools/magdyn/`.
-- Create a "build" directory: `mkdir build && cd build`.
-- Build the binary: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
-- The program can be launched via `./magpie`.
+- Build the program: `cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --parallel 4`.
+- The program can be launched via `./build/magpie`.
 
 
 ## Compiling the *Magpie* Python Package
 - Go to the module's directory: `cd tools_py/magdyn/`.
-- Create a "build" directory: `mkdir build && cd build`.
-- Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
-- Install the *Python* package: `sudo make install`.
+- Build the *Python* package: `cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --parallel 4`.
+- Install the *Python* package: `cmake --install build --strip`.
 
 
 ## Compiling the *Magpie* C Library
