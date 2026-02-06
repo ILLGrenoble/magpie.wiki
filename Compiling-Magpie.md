@@ -22,7 +22,7 @@ The magnon code consists of the following sub-modules:
 
 
 ### Example: Fedora
-For Fedora, run the following commands:
+For [Fedora](https://www.fedoraproject.org), run the following commands:
 ```
 sudo dnf install clang cmake boost-devel boost-python3 swig \
     hdf5-devel qhull-devel lapack-devel root-minuit2 \
