@@ -10,6 +10,8 @@ The magnon code consists of the following sub-modules:
 
 ## Preliminary Steps
 ### General
+The general steps to build Magpie for all operating systems are described here, please see the next sections for instructions specific to a certain system.
+
 - *Magpie* needs a C++20 compatible compiler, for example [g++](https://gcc.gnu.org) or [clang++](https://clang.llvm.org), as well as [gfortran](https://gcc.gnu.org/wiki/GFortran).
 - Please install development versions of the following libraries, preferably using your system's package manager:
   - [Boost](https://www.boost.org) and Boost-Python,
@@ -21,7 +23,7 @@ The magnon code consists of the following sub-modules:
 - External libraries on which *Magpie* depends can be built using `./build_externals.sh`.
 
 
-### Example: Fedora
+### Building on Fedora
 For [Fedora](https://www.fedoraproject.org), run the following commands:
 ```
 sudo dnf install git wget cmake clang boost-devel boost-python3 \
@@ -34,7 +36,7 @@ cd magpie
 ```
 
 
-### Example: Ubuntu
+### Building on Ubuntu
 For [Ubuntu](https://ubuntu.com), run the following commands:
 ```
 sudo apt install git wget cmake g++ libboost-all-dev swig \
