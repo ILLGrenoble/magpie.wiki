@@ -37,15 +37,12 @@ cd magpie
 ### Example: Ubuntu
 For [Ubuntu](https://ubuntu.com), run the following commands:
 ```
-sudo apt install git wget cmake g++ libboost-all-dev \
-    qt6-tools-dev qt6-svg-dev gemmi gemmi-dev \
-    swig liblapacke-dev libhdf5-dev
+sudo apt install git wget cmake g++ libboost-all-dev swig \
+    qt6-tools-dev qt6-svg-dev libhdf5-dev libgl1-mesa-dev
 
 git clone https://github.com/ILLGrenoble/magpie
 cd magpie
-./setup/externals/build_minuit.sh
-./setup/externals/build_qhull.sh
-./setup/externals/build_qcp.sh
+./build_externals.sh
 ```
 
 
