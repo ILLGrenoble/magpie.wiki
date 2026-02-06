@@ -5,7 +5,9 @@ The main documentation can be found in the [Takin Wiki](https://github.com/ILLGr
 ## Contents
 1. Setup
    - [Compiling Magpie](Compiling-Magpie)
-2. Links
+2. Infos
+   - [Project History](Project-History)
+3. Links
     - [Magpie Code Repository](https://github.com/ILLGrenoble/magpie)
     - [Takin Code Repository](https://github.com/ILLGrenoble/takin)
     - [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki)
