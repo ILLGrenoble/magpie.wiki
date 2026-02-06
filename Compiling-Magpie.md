@@ -34,6 +34,21 @@ cd magpie
 ```
 
 
+### Example: Ubuntu
+For [Ubuntu](https://ubuntu.com), run the following commands:
+```
+sudo apt install git cmake g++ libboost-all-dev \
+    gemmi gemmi-dev qt6-tools-dev qt6-svg-dev \
+    swig liblapacke-dev libhdf5-dev
+
+git clone https://github.com/ILLGrenoble/magpie
+cd magpie
+./setup/externals/build_minuit.sh
+./setup/externals/build_qhull.sh
+./setup/externals/build_qcp.sh
+```
+
+
 ## Compiling the *Magpie* GUI as Stand-Alone Program
 - Go to the GUI's directory: `cd tools/magdyn/`.
 - Create a "build" directory: `mkdir build && cd build`.
