@@ -23,6 +23,18 @@ The general steps to build *Magpie* for all operating systems are described here
 - External libraries on which *Magpie* depends can be built using `./build_externals.sh`.
 
 
+### Building on Ubuntu
+For [Ubuntu](https://ubuntu.com), run the following commands:
+```
+sudo apt install git wget cmake g++ libboost-all-dev swig \
+    qt6-tools-dev qt6-svg-dev libhdf5-dev libgl1-mesa-dev
+
+git clone https://github.com/ILLGrenoble/magpie
+cd magpie
+./build_externals.sh
+```
+
+
 ### Building on Fedora
 For [Fedora](https://www.fedoraproject.org), run the following commands:
 ```
@@ -36,11 +48,11 @@ cd magpie
 ```
 
 
-### Building on Ubuntu
-For [Ubuntu](https://ubuntu.com), run the following commands:
+### Building on Mac
+Install [Homebrew](https://brew.sh) and run the following commands:
 ```
-sudo apt install git wget cmake g++ libboost-all-dev swig \
-    qt6-tools-dev qt6-svg-dev libhdf5-dev libgl1-mesa-dev
+brew install git wget cmake llvm gcc boost boost-python3 python \
+    swig hdf5 qt qtbase qt3d qtimageformats qtsvg qttools
 
 git clone https://github.com/ILLGrenoble/magpie
 cd magpie
