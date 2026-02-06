@@ -1,7 +1,7 @@
 [Back to Contents](Home).
 
 ## Paths
-The magnon code consists of the following sub-modules:
+The *Magpie* project consists of the following sub-modules:
 - The basic calculation library can be found in the directory [magpie/tlibs2/libs/magdyn](https://github.com/ILLGrenoble/magpie/tree/main/tlibs2/libs/magdyn).
 - The code for the GUI is in the directory [magpie/tools/magdyn](https://github.com/ILLGrenoble/magpie/tree/main/tools/magdyn).
 - The code for the *Python* scripting interface can be found in the directory [magpie/tools_py/magdyn](https://github.com/ILLGrenoble/magpie/tree/main/tools_py/magdyn).
@@ -10,7 +10,7 @@ The magnon code consists of the following sub-modules:
 
 ## Preliminary Steps
 ### General
-The general steps to build Magpie for all operating systems are described here, please see the next sections for instructions specific to a certain system.
+The general steps to build *Magpie* for all operating systems are described here, please see the next sections for instructions specific to a certain system.
 
 - *Magpie* needs a C++20 compatible compiler, for example [g++](https://gcc.gnu.org) or [clang++](https://clang.llvm.org), as well as [gfortran](https://gcc.gnu.org/wiki/GFortran).
 - Please install development versions of the following libraries, preferably using your system's package manager:
