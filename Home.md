@@ -1,5 +1,6 @@
-Welcome to the *Magpie* Wiki!
-The main documentation can be found in the [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki).
+Welcome to the *Magpie* Wiki!  
+<img src="https://raw.githubusercontent.com/ILLGrenoble/magpie/main/res/magpie.svg" width="10%" height="10%" title="Logo" alt="">  
+For the moment, the main documentation can be found in the [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki).
 
 
 ## Contents
