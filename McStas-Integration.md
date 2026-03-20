@@ -19,7 +19,7 @@ cd magpie
 
 ## Using *Magpie* from a *McStas* simulation
 - Go to the test directory: `cd tools_c/test`.
-- Compile the *McStas* test instrument towards C code: `mcstas --verbose -o test.c test.instr`.
+- Compile the *McStas* test instrument towards C code: `mcstas -o test.c test.instr`.
 - Compile the C code and link to the *Magpie* library: `gcc -I.. -L../build -o test test.c -lmagpie_c -lm`.
   The include directory (switch -I) has to point to the *magpie_c.h* file's path, the library directory (switch -L) has to point to path of the *libmagpie_c.so* file.
 - Run the instrument simulation: `LD_LIBRARY_PATH=../build ./test`.
