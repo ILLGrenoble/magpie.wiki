@@ -15,6 +15,7 @@ cd magpie
 - Go to the library's directory: `cd tools_c`.
 - Create a "build" directory: `mkdir build && cd build`.
 - Build the *C* library: `cmake -DCMAKE_BUILD_TYPE=Release .. && make -j4`.
+  This creates the *libmagpie_c.so* dynamic library file.
 
 
 ## Using *Magpie* from a *McStas* simulation
