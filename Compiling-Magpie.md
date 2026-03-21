@@ -62,7 +62,7 @@ cd magpie
 
 ## Compiling the full *Magpie* Package
 - Build: `cmake -DCMAKE_BUILD_TYPE=Release -DBUILD_MODULES=False -B build && cmake --build build --parallel 4`.
-- Install: `cmake --install build --strip`
+- Install: `sudo cmake --install build --strip`
 - Alternatively, the program can be directly launched via `./build/magpie/magpie` without installation.
 
 
