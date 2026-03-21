@@ -48,6 +48,20 @@ cd magpie
 ```
 
 
+### 🔱 Building on FreeBSD
+For [FreeBSD](https://www.freebsd.org), run the following commands:
+```
+pkg install git wget cmake bash sudo \
+    boost-all boost-libs qt6-base qt6-svg \
+    swig lapack lapacke hdf5 qhull gemmi 
+
+git clone https://github.com/ILLGrenoble/magpie
+cd magpie
+sh ./setup/externals/build_minuit.sh
+sh ./setup/externals/build_qcp.sh
+```
+
+
 ### 🍎 Building on Mac
 Install [Homebrew](https://brew.sh) and run the following commands:
 ```
