@@ -27,7 +27,7 @@
 
 
 ## Compiling the *Magpie* C Library
-Go to the *tools_c*, C library's directory (from the *Magpie* root directory) and build it:
+Go to the *tools_c*, C library's directory (from the *Magpie* root directory), and build the library:
 ```
 cd tools_c
 cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --parallel 4
