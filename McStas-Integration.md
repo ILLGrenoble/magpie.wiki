@@ -36,7 +36,7 @@ This creates the *build/libmagpie_c.so* dynamic library.
 
 
 ## Using *Magpie* from a *McStas* simulation
-- Go to the *test* directory (from the *tools_c* directory) and compile the *McStas* test instrument, *test.instr*, towards C code:
+- Go to the *test* directory (from the *magpie/tools_c* directory) and compile the *McStas* test instrument, *test.instr*, towards C code:
   ```
   cd test
   mcstas -o test.c test.instr
@@ -47,11 +47,13 @@ This creates the *build/libmagpie_c.so* dynamic library.
   ```
   gcc -I.. -L../build -o test test.c -lmagpie_c -lm
   ```
-  The include directory (switch -I) has to point to the *magpie_c.h* file's path, the library directory (switch -L) has to point to path of the *libmagpie_c.so* file.
-  This creates the executable file *test*.
+  This creates the executable file *test*.  
+  The include directory (switch -I) has to point to the *magpie_c.h* file's path (found one directory above, under *magpie/tools_c*). 
+  The library directory (switch -L) has to point to path of the *libmagpie_c.so* file created before (found under *magpie/tools_c/build*).
 
 - Run the instrument simulation:
   ```
   LD_LIBRARY_PATH=../build ./test
   ```
-  The *LD_LIBRARY_PATH* has to point to where the *libmagpie_c.so* file is found, i.e. to the *build* directory created before.
+  The *LD_LIBRARY_PATH* has to point to where the *libmagpie_c.so* file is found, 
+  i.e. to the *build* directory created before.
