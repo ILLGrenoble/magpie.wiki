@@ -1,5 +1,8 @@
 [Back to Contents](Home).
 
+This is a step-by-step guide on how to run *Magpie* from within a *McStas* simulation.
+
+
 ## Preliminary Steps (for Ubuntu)
 - Run the following commands to install the needed system packages:
   ```
