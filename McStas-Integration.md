@@ -38,7 +38,7 @@ cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --parallel 4
 This creates the *build/libmagpie_c.so* dynamic library.
 
 
-## Using *Magpie* from a *McStas* simulation
+## Using *Magpie* from a *McStas* Simulation
 - Go to the *test* directory (from the *magpie/tools_c* directory) and compile the *McStas* test instrument, *test.instr*, towards C code:
   ```
   cd test
