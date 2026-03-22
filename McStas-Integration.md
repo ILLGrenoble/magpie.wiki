@@ -30,7 +30,8 @@ This is a step-by-step guide on how to run *Magpie* from within a *McStas* simul
 
 
 ## Compiling the *Magpie* C Library
-Go to the *tools_c*, C library's directory (from the *Magpie* root directory), and build the library:
+Go to [tools_c](https://github.com/ILLGrenoble/magpie/tree/main/tools_c),
+the C library's directory (from the *Magpie* root directory), and build the library:
 ```
 cd tools_c
 cmake -DCMAKE_BUILD_TYPE=Release -B build && cmake --build build --parallel 4
