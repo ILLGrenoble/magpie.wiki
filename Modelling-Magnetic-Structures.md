@@ -1,5 +1,6 @@
 [Back to Contents](Home).
 
+In this tutorial, we demonstrate how to model magnetic structures in *Magpie* and calculate the dispersion relation.
 The final model files that are created here can be found under
 - [demos/magnon_afm/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_afm/model.magdyn) and 
 - [demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/model.magdyn).
