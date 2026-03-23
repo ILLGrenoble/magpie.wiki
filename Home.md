@@ -6,9 +6,11 @@ For the moment, the main documentation can be found in the [Takin Wiki](https://
 ## Contents
 1. Setup
    - [Compiling Magpie](Compiling-Magpie)
-2. Projects
+2. Using Magpie / Tutorials
+   - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
+3. Projects
    - [McStas Integration](McStas-Integration)
-3. Links
+4. Links
     - [Magpie Code Repository](https://github.com/ILLGrenoble/magpie)
     - [Takin Code Repository](https://github.com/ILLGrenoble/takin)
     - [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki)
