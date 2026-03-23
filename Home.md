@@ -8,6 +8,7 @@ For the moment, the main documentation can be found in the [Takin Wiki](https://
    - [Compiling Magpie](Compiling-Magpie)
 2. Using Magpie / Tutorials
    - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
+   - [Importing Magnetic Structures](Importing-Magnetic-Structures)
 3. Projects
    - [McStas Integration](McStas-Integration)
 4. Links
