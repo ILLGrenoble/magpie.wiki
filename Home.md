@@ -1,4 +1,4 @@
-Welcome to the *Magpie* Wiki!  
+Welcome to the *Magpie* documentation!  
 <img src="https://raw.githubusercontent.com/ILLGrenoble/magpie/main/res/magpie.svg" width="10%" height="10%" title="Logo" alt="">  
 Additional documentation can be found in the [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki).
 
