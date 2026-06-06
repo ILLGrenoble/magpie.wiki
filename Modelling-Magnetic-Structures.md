@@ -21,7 +21,7 @@ we create a simple one-dimensional antiferromagnetic spin chain.
    - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
      Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
 
-3. Since the structure is non-commensurate, enter the following ordering vector:  
+3. Since the structure's magnetic unit cell is twice the size of its nuclear one, enter the following ordering vector:  
    Oh = 0.5, Ok = 0, Ol = 0.
 
 4. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
