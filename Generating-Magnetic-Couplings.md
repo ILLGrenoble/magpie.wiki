@@ -1,8 +1,5 @@
 [Back to Contents](Home).
 
-**WORK IN PROGRESS**
-
-
 In this tutorial, we demonstrate how to model a magnetic structure and assign exchange constants based on the couplings' symmetry.
 
 As example we re-create the theoretical model of the altermagnetic compound CrSb given by
@@ -13,7 +10,7 @@ in this tutorial and calculate its dynamics.
 ## Crystal and Atom Positions
 1. First, we enter the crystal parameters:
    - In the *Magpie* main window select the "Structure" -> "Crystal".
-   - Enter the lattice constants and angles.
+   - Enter the lattice constants and angles for the hexagonal lattice.
    - Enter space group #194.
 2. In the next step, the magnetic sites are created using these steps:
    - In the *Magpie* main window select the "Structure" -> "Sites" tab and enter a site
@@ -24,14 +21,11 @@ in this tutorial and calculate its dynamics.
 ## Exchange Terms
 1. Before creating the couplings, it is useful to define the exchange constants as variables:
    - First, go to the "Structure" -> "Variables" tab to enter the coupling constants from table 1
-     in [(Zhang 2025)](https://doi.org/10.1103/PhysRevB.111.174451):
-     |Variable | Value    |  |Variable | Value    |
-     |---------|----------|--|---------|----------|
-     |TODO     | TODO     |  |TODO     | TODO     |
-
+     in [(Zhang 2025)](https://doi.org/10.1103/PhysRevB.111.174451), name them "J1", "J2", ..., "J12".
 2. Finally, we generate all couplings between the sites up to a certain distance using the following steps:
    - Under "Generate Possible Coupling Terms by Distance", enter a maximum distance d = 10 Å, a maximum order of 4, and n = 500 maximum generated couplings.
    - Click the "Generate" button.
+   - Assign the J1, J2, ..., J12 constants to the couplings with corresponding symmetry index 1, 2, ..., 12. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu.
 
 
 ## References
