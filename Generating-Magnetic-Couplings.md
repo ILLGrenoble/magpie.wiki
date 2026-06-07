@@ -25,7 +25,7 @@ in this tutorial and calculate its dynamics.
 2. Finally, we generate all couplings between the sites up to a certain distance using the following steps:
    - Under "Generate Possible Coupling Terms by Distance", enter a maximum distance d = 9 Å, a maximum order of 4, and n = 500 maximum generated couplings.
    - Click the "Generate" button.
-   - Assign the J1, J2, ..., J12 constants to the couplings with corresponding symmetry index 1, 2, ..., 12. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu.
+   - Assign the J1, J2, ..., J12 constants to the couplings with corresponding symmetry index 1, 2, ..., 12. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu. For example, enter "J1" in the "J" field, select "Symmetry Index" 1 and click assign. The same has to be done for the other Js.
 
 
 ## References
