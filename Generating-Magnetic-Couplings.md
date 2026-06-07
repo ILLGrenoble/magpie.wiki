@@ -18,7 +18,7 @@ in this tutorial and calculate its dynamics.
    - To generate the symmetry-equivalent sites, click the "Generate" next to the "Create Symmetry-Equivalent Sites" label in the "Sites" tab.
 
 
-## Exchange Terms
+## Exchange Terms and Variable Assignment
 1. Before creating the couplings, it is useful to define the exchange constants as variables:
    - First, go to the "Structure" -> "Variables" tab to enter the coupling constants from table 1
      in [(Zhang 2025)](https://doi.org/10.1103/PhysRevB.111.174451), name them "J1", "J2", ..., "J12".
