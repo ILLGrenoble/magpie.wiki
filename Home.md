@@ -8,8 +8,8 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
    - [Compiling Magpie](Compiling-Magpie)
 2. Using Magpie / Tutorials
    - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
-   - [Generating Magnetic Couplings](Generating-Magnetic-Couplings)
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
+   - [Generating Magnetic Couplings](Generating-Magnetic-Couplings)
 3. Projects
    - [McStas Integration](McStas-Integration)
 4. Links
