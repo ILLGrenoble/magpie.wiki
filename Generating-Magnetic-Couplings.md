@@ -1,0 +1,38 @@
+[Back to Contents](Home).
+
+**WORK IN PROGRESS**
+
+
+In this tutorial, we demonstrate how to model a magnetic structure and assign exchange constants based on the couplings' symmetry.
+
+As example we re-create the theoretical model of the altermagnetic compound CrSb given by
+[(Zhang 2025)](https://doi.org/10.1103/PhysRevB.111.174451)
+in this tutorial and calculate its dynamics.
+
+
+## Crystal and Atom Positions
+1. First, we enter the crystal parameters:
+   - In the *Magpie* main window select the "Structure" -> "Crystal".
+   - Enter the lattice constants and angles.
+   - Enter space group #194.
+2. In the next step, the magnetic sites are created using these steps:
+   - In the *Magpie* main window select the "Structure" -> "Sites" tab and enter a site
+     with the coordinates (0, 0, 0), spin direction S = [0, 0, 1], and magnitude |S| = 1.5.
+   - To generate the symmetry-equivalent sites, click the "Generate" next to the "Create Symmetry-Equivalent Sites" label in the "Sites" tab.
+
+
+## Exchange Terms
+1. Before creating the couplings, it is useful to define the exchange constants as variables:
+   - First, go to the "Structure" -> "Variables" tab to enter the coupling constants from table 1
+     in [(Zhang 2025)](https://doi.org/10.1103/PhysRevB.111.174451):
+     |Variable | Value    |  |Variable | Value    |
+     |---------|----------|--|---------|----------|
+     |TODO     | TODO     |  |TODO     | TODO     |
+
+2. Finally, we generate all couplings between the sites up to a certain distance using the following steps:
+   - Under "Generate Possible Coupling Terms by Distance", enter a maximum distance d = 10 Å, a maximum order of 4, and n = 500 maximum generated couplings.
+   - Click the "Generate" button.
+
+
+## References
+(Zhang 2025) [Y.-F. Zhang, _et al._, Phys. Rev. B **111**, 174451 (2025), DOI: 10.1103/PhysRevB.101.144411](https://doi.org/10.1103/PhysRevB.111.174451), also available [here](https://arxiv.org/abs/2503.12920).
