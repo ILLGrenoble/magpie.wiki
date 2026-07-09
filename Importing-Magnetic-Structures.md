@@ -51,7 +51,7 @@ site_idx = 1
 @printf("# %6s %10s %10s %10s %10s %10s %10s %10s\n",
     "name", "x", "y", "z", "Sx", "Sy", "Sz", "|S|")
 for (r, s) in zip(magsys.crystal.positions, magsys.dipoles)
-    @printf(stderr, "%8d %10.4g %10.4g %10.4g %10.4g %10.4g %10.4g %10.4g\n",
+    @printf("%8d %10.4g %10.4g %10.4g %10.4g %10.4g %10.4g %10.4g\n",
         site_idx, r[1], r[2], r[3], s[1], s[2], s[3], norm2(s))
     global site_idx += 1
 end
@@ -73,7 +73,7 @@ for interaction in magsys.interactions_union
             dmi[3] =  p.bilin[1, 2]
         end
 
-        @printf(stderr, "%8d %8d %8d %8d %8d %8d %10.4g %10.4g %10.4g %10.4g\n",
+        @printf("%8d %8d %8d %8d %8d %8d %10.4g %10.4g %10.4g %10.4g\n",
             term_idx, p.bond.i, p.bond.j, p.bond.n[1], p.bond.n[2], p.bond.n[3],
             J, dmi[1], dmi[2], dmi[3])
 
