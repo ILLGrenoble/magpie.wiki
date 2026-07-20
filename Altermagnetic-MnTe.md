@@ -22,11 +22,16 @@ and calculate its spin dynamics.
 ## Exchange Terms and Variable Assignment
 1. Before creating the couplings, it is useful to define the exchange constants as variables:
    - First, go to the "Structure" -> "Variables" tab to enter the coupling constants from table 1
-     in [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702), name them "J1", "J2", ..., "J12".
+     in [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702), name them "J1", "J2", "J3", "J10", and "J11".
 2. Finally, we generate all couplings between the sites up to a certain distance using the following steps:
    - Under "Generate Possible Coupling Terms by Distance", enter a maximum distance d = 10 Å, a maximum order of 4, and n = 200 maximum generated couplings.
    - Click the "Generate" button.
-   - Assign the J1, J2, J1, J10, and J11 constants to the couplings with corresponding symmetry index 1, 2, ..., 11. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu. For example, enter "J1" in the "J" field, select "Symmetry Index" 1 and click assign. The same has to be done for the other Js.
+   - Assign the J1, J2, J3, J10, and J11 constants to the couplings with corresponding symmetry index 1, 2, ..., 11. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu. For example, enter "J1" in the "J" field, select "Symmetry Index" 1 and click assign. The same has to be done for the other Js. The constants are given in [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702) as: 
+     |Variable | Value    |  |Variable | Value    |
+     |---------|----------|--|---------|----------|
+     |J1       | 3.99     |  |J10      | 0.068    |
+     |J2       | -0.12    |  |J11      | -0.022   |
+     |J3       | 0.47     |  |         |          |
 
 
 ## References
