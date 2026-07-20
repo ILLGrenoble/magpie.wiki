@@ -11,7 +11,7 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
    - [Generating Magnetic Couplings](Generating-Magnetic-Couplings)
 3. Further Tutorials
-   - [Altermagnetic MnTe](Altermagnetic-MnTe)
+   - [Altermagnetic CrSb](Altermagnetic-CrSb)
 4. Projects
    - [McStas Integration](McStas-Integration)
 5. Links
