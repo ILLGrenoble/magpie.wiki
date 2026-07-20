@@ -7,9 +7,9 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
 1. Setup
    - [Compiling Magpie](Compiling-Magpie)
 2. Using Magpie / Basic Tutorials
-   - [Modelling Magnetic Structures](Modelling-Magnetic-Structures-[Cu2OSeO3])
+   - [Modelling Magnetic Structures (Example: Cu2OSeO3)](Modelling-Magnetic-Structures)
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
-   - [Generating Magnetic Couplings](Generating-Magnetic-Couplings-[MnTe])
+   - [Generating Magnetic Couplings (Example: MnTe)](Generating-Magnetic-Couplings)
 3. Further Tutorials
    - [Altermagnetic CrSb](Altermagnetic-CrSb)
 4. Projects
