@@ -6,7 +6,7 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
 ## Contents
 1. Setup
    - [Compiling Magpie](Compiling-Magpie)
-2. Using Magpie / Tutorials
+2. Using Magpie / Basic Tutorials
    - [Modelling Magnetic Structures](Modelling-Magnetic-Structures)
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
    - [Generating Magnetic Couplings](Generating-Magnetic-Couplings)
