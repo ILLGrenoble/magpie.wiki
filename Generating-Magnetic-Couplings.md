@@ -14,7 +14,7 @@ in this tutorial and calculate its dynamics.
      a = b = 4.13 Å, c = 5.45 Å;  
      α = β = 90°, γ = 120°.
    - Enter space group #194.
-2. In the next step, the magnetic sites are created using these steps:
+2. Next, the magnetic sites are created using these steps:
    - In the *Magpie* main window select the "Structure" -> "Sites" tab and enter a site
      with the coordinates (0, 0, 0), spin direction S = [0, 0, 1], and magnitude |S| = 1.5.
    - To generate the symmetry-equivalent sites, click the "Generate" next to the "Create Symmetry-Equivalent Sites" label in the "Sites" tab.
