@@ -31,5 +31,14 @@ in this tutorial and calculate its dynamics.
    - Assign the J1, J2, ..., J12 constants to the couplings with corresponding symmetry index 1, 2, ..., 12. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu. For example, enter "J1" in the "J" field, select "Symmetry Index" 1 and click assign. The same has to be done for the other Js.
 
 
+## Plotting the Dispersion
+The dispersion relation can be plotted using the "Dispersion" tab on the right-hand side of the window.
+In the panel, enter:
+  - a start momentum transfer Q of h = 0, k = 0, and l = 0 
+  - and an end Q of h = 0.5, k = 0, and l = 0.5
+
+to see the altermagnetic spin-splitting of the magnon modes.
+
+
 ## References
 (Zhang 2025) [Y.-F. Zhang, _et al._, Phys. Rev. B **111**, 174451 (2025), DOI: 10.1103/PhysRevB.101.144411](https://doi.org/10.1103/PhysRevB.111.174451), also available [here](https://arxiv.org/abs/2503.12920).
