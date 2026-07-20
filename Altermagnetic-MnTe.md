@@ -1,0 +1,33 @@
+[Back to Contents](Home).
+
+In this tutorial, we re-create the theoretical model of the altermagnetic compound MnTe given by
+[(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702)
+and calculate its spin dynamics.
+
+
+## Crystal and Atom Positions
+1. First, we enter the crystal parameters:
+   - In the *Magpie* main window select the "Structure" -> "Crystal".
+   - Enter the lattice constants and angles for the hexagonal lattice:  
+     a = b = 4.01 Å, c = 6.62 Å;  
+     α = β = 90°, γ = 120°.
+   - Select space group #194.
+2. Next, the sites are created using these steps:
+   - In the *Magpie* main window select the "Structure" -> "Sites" tab and enter a site
+     with the coordinates (0, 0, 0), spin direction S = [0, 1, 0], and magnitude |S| = 2.5.
+   - To generate the symmetry-equivalent sites, click the "Generate" next to the "Create Symmetry-Equivalent Sites" label in the "Sites" tab.
+   - Set the spin direction of the second, generated site to S = [0, -1, 0].
+
+
+## Exchange Terms and Variable Assignment
+1. Before creating the couplings, it is useful to define the exchange constants as variables:
+   - First, go to the "Structure" -> "Variables" tab to enter the coupling constants from table 1
+     in [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702), name them "J1", "J2", ..., "J12".
+2. Finally, we generate all couplings between the sites up to a certain distance using the following steps:
+   - Under "Generate Possible Coupling Terms by Distance", enter a maximum distance d = 10 Å, a maximum order of 4, and n = 200 maximum generated couplings.
+   - Click the "Generate" button.
+   - Assign the J1, J2, ..., J11 constants to the couplings with corresponding symmetry index 1, 2, ..., 11. To do this quickly, select "Structure" -> "Assign Multiple Couplings..." in the menu. For example, enter "J1" in the "J" field, select "Symmetry Index" 1 and click assign. The same has to be done for the other Js.
+
+
+## References
+(Liu 2024) [Z. Liu, _et al._, Phys. Rev. Lett. **133**, 156702 (2024), DOI: 10.1103/PhysRevLett.133.156702](https://doi.org/10.1103/PhysRevLett.133.156702), also available [here](https://arxiv.org/abs/2408.16490).
