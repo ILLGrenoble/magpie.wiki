@@ -36,5 +36,14 @@ and calculate its spin dynamics.
      |J3       | 0.47     |  |         |          |
 
 
+## Plotting the Dispersion
+The dispersion relation can be plotted using the "Dispersion" tab on the right-hand side of the window.
+In the panel, enter:
+  - a start momentum transfer Q of h = 1.67, k = 0, and l = -0.5 
+  - and an end Q of h = 1.67, k = 0, and l = 0.5
+
+to see the altermagnetic spin-splitting of the magnon modes.
+
+
 ## References
 (Liu 2024) [Z. Liu, _et al._, Phys. Rev. Lett. **133**, 156702 (2024), DOI: 10.1103/PhysRevLett.133.156702](https://doi.org/10.1103/PhysRevLett.133.156702), also available [here](https://arxiv.org/abs/2408.16490).
