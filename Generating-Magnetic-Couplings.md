@@ -46,7 +46,7 @@ to see the altermagnetic spin-splitting of the magnon modes.
 
 
 ## Scripting
-All the preceding steps can also be executed automatically using *Magpie's* Python scripting interface.
+All the preceding steps can also be executed automatically using *Magpie's* *Python* scripting interface.
 An example can be found [here](https://github.com/ILLGrenoble/magpie/blob/main/examples_py/altermagnetic_MnTe.py).
 
 
