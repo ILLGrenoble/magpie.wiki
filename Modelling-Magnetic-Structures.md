@@ -74,7 +74,7 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
      This uses the space group #198 P2_13 selected in the "Sample" tab.
 
 ### Optional: Python Scripting
-Alternatively, an example *Python* script performing the same steps automatically can be found in the files
+Alternatively, example *Python* scripts performing the same steps automatically can be found in the files
 - [demos/magnon_Cu2OSeO3/create_model.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/create_model.py),
 - [demos/magnon_Cu2OSeO3/load_model.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/load_model.py), and
 - [demos/magnon_Cu2OSeO3/calc_dispersion.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/calc_dispersion.py),
