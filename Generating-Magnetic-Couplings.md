@@ -5,6 +5,8 @@ In this tutorial, we demonstrate how to model a magnetic structure and assign ex
 As example, we re-create the theoretical model of the altermagnetic compound MnTe given by
 [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702)
 and calculate its spin dynamics.
+The fully worked-out model can be found in the [examples folder](https://github.com/ILLGrenoble/magpie/blob/main/examples/)
+in the file [altermagnetic_MnTe.magpie](https://github.com/ILLGrenoble/magpie/blob/main/examples/altermagnetic_MnTe.magpie).
 
 
 ## Crystal and Atom Positions
@@ -47,7 +49,7 @@ to see the altermagnetic spin-splitting of the magnon modes.
 
 ## Scripting
 All the preceding steps can also be executed automatically using *Magpie's* *Python* scripting interface.
-An example can be found [here](https://github.com/ILLGrenoble/magpie/blob/main/examples_py/altermagnetic_MnTe.py).
+An example script can be found [here](https://github.com/ILLGrenoble/magpie/blob/main/examples_py/altermagnetic_MnTe.py).
 
 
 ## References
