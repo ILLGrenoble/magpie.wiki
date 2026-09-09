@@ -1,6 +1,6 @@
 [Back to Contents](Home).
 
-### Usage of the terms _commensurate_ and _incommensurate_
+## Usage of the terms _commensurate_ and _incommensurate_
 In the software, the word incommensurate signifies any system with a non-zero propagation vector.
 This is modeled along the two distinct ways of calculating the Hamiltonian.
 Such a definition is notably different to the usual physical definition in which only non-rational
