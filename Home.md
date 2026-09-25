@@ -15,8 +15,8 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
 4. Miscellaneous
    - [Notes](Notes)
    - [McStas Integration Project](McStas-Integration)
+   - [Project History](Project-History)
 5. Links
-    - [Magpie Code Repository](https://github.com/ILLGrenoble/magpie)
-    - [Takin Code Repository](https://github.com/ILLGrenoble/takin)
-    - [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki)
-    - [Project History](Project-History)
+   - [Magpie Code Repository](https://github.com/ILLGrenoble/magpie)
+   - [Takin Code Repository](https://github.com/ILLGrenoble/takin)
+   - [Takin Wiki](https://github.com/ILLGrenoble/takin/wiki)
