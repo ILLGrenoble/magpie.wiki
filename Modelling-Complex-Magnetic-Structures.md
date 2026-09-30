@@ -1,35 +1,7 @@
 [Back to Contents](Home).
 
-In this tutorial, we demonstrate how to model magnetic structures in *Magpie* and calculate the dispersion relation.
-The final model files that are created here can be found under
-- [demos/magnon_afm/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_afm/model.magdyn) and 
-- [demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/model.magdyn).
-
-
-## Creating a Simple Model
-To demonstrate the basic functionality of *Magpie*,
-we create a simple one-dimensional antiferromagnetic spin chain.
-
-1. In the first step, one magnetic site is placed:
-   - In the *Magpie* main window select the "Structure" -> "Sites" tab and enter an a site
-     with the coordinates (0, 0, 0), and |S| = 1 and a name for the site, for example "spin".
-
-2. Next we create the couplings, which will generate the spin chain:
-   - Go to the "Structure" -> "Couplings" tab and enter an interaction between the site
-     and the corresponding one in the next cell using the parameters:  
-     Site 1 = "spin", Site 2 = "spin" (where "spin" is the name of the site that was chosen above), Cell Δx = 1, Cell Δy = 0 Cell Δz = 0, J = 0.5.
-   - If you wish to see more sites in the chain, you can add more couplings having J = 0, e.g.:  
-     Site 1 = "spin", Site 2 = "spin", Cell Δx = -1, -2, 2, ..., Cell Δy = 0 Cell Δz = 0, J = 0.
-
-3. Since the structure's magnetic unit cell is twice the size of its nuclear one, enter the following ordering vector:  
-   Oh = 0.5, Ok = 0, Ol = 0.
-
-4. Clicking on "View..." shows a 3-d representation of the magnetic sites and their couplings.
-
-### Optional: Python Scripting
-Instead of using the graphical user-interface, the same model can also be created via a *Python* 
-scripting interface. A full example script can be found in the file 
-[demos/magnon_afm/calc.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_afm/calc.py).
+In this tutorial, we demonstrate how to model complex magnetic structures in *Magpie* and calculate the dispersion relation.
+The final model file that is created here can be found under [demos/magnon_Cu2OSeO3/model.magdyn](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/model.magdyn).
 
 
 ## Creating a Complex Model
@@ -73,7 +45,8 @@ as shown in figure 1 (a), (c), and (d) in [(Luo 2020)](https://doi.org/10.1103/P
    - Generate the symmetry-equivalent couplings by clicking the "Generate" button next to the "Create Symmetry-Equivalent Couplings" label.
      This uses the space group #198 P2_13 selected in the "Sample" tab.
 
-### Optional: Python Scripting
+
+## Optional: Python Scripting
 Alternatively, example *Python* scripts performing the same steps automatically can be found in the files
 - [demos/magnon_Cu2OSeO3/create_model.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/create_model.py),
 - [demos/magnon_Cu2OSeO3/load_model.py](https://github.com/ILLGrenoble/takin/blob/master/demos/magnon_Cu2OSeO3/load_model.py), and
