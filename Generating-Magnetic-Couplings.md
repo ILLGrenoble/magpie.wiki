@@ -15,7 +15,7 @@ in the file [altermagnetic_MnTe.magpie](https://github.com/ILLGrenoble/magpie/bl
 1. First, we enter the crystal parameters:
    - In the *Magpie* main window select the "Structure" -> "Crystal".
    - Enter the lattice constants and angles for the hexagonal lattice:  
-     a = b = 4.1 Å, c = 6.62 Å;  
+     a = b = 4.1 Å, c = 6.6 Å;  
      α = β = 90°, γ = 120°.
    - Select space group #194.
 2. Next, the sites are created using these steps:
