@@ -1,8 +1,8 @@
 [Back to Contents](Home).
 
 In this tutorial, we demonstrate how to model a simple magnetic structure in *Magpie* and calculate the dispersion relation.
-The final model file that is created here can be found under
-- [examples/antiferromagnetic_chain.magpie](https://github.com/ILLGrenoble/magpie/blob/main/examples/antiferromagnetic_chain.magpie) and 
+The final model file that is created here can be found under 
+[examples/antiferromagnetic_chain.magpie](https://github.com/ILLGrenoble/magpie/blob/main/examples/antiferromagnetic_chain.magpie).
 
 
 ## Creating the Model
