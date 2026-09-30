@@ -8,7 +8,7 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
    - [Compiling Magpie](Compiling-Magpie)
 2. Using Magpie / Basic Tutorials
    - [Modelling Simple Magnetic Structures](Modelling-Simple-Magnetic-Structures)
-   - [Generating Magnetic Couplings By Length (Example: MnTe)](Generating-Magnetic-Couplings)
+   - [Generating Magnetic Couplings (Example: MnTe)](Generating-Magnetic-Couplings)
    - [Modelling Complex Magnetic Structures (Example: Cu2OSeO3)](Modelling-Complex-Magnetic-Structures)
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
 3. Further Tutorials
