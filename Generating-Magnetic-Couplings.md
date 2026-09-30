@@ -2,7 +2,9 @@
 
 In this tutorial, we demonstrate how to model a magnetic structure and assign exchange constants based on the couplings' symmetry.
 
-As example, we re-create the theoretical model of the altermagnetic compound MnTe given by
+**This tutorial is also available as [video](https://youtu.be/DRu8KEHsevY).**
+
+We re-create the theoretical model of the altermagnetic compound MnTe given by
 [(Liu 2024)](https://doi.org/10.1103/PhysRevLett.133.156702)
 and calculate its spin dynamics.
 The fully worked-out model can be found in the [examples folder](https://github.com/ILLGrenoble/magpie/blob/main/examples/)
