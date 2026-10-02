@@ -13,6 +13,7 @@ Additional documentation can be found in the [Takin Wiki](https://github.com/ILL
    - [Importing Magnetic Structures](Importing-Magnetic-Structures)
 3. Further Tutorials
    - [Altermagnetic CrSb](Altermagnetic-CrSb)
+   - [List of Video Tutorials](Video-Tutorials)
 4. Miscellaneous
    - [Notes](Notes)
    - [McStas Integration Project](McStas-Integration)
