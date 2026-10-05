@@ -75,6 +75,8 @@ cd magpie
 
 
 ## Compiling the full *Magpie* Package
+In the *Magpie* repository (as set up above), issue the following commands:
+
 - Build: `cmake -DBUILD_MODULES=False -B build && cmake --build build --parallel 4`.
 - Install: `sudo cmake --install build --strip`
 - Alternatively, the program can be directly launched via `./build/magpie/magpie` without installation.
