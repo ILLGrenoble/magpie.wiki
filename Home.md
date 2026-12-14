@@ -19,7 +19,7 @@ Documentation on how to use _Magpie_ together with _Takin_ for resolution-convol
    - [McStas Integration Project](McStas-Integration)
    - [Project History](Project-History)
 5. Links
-   - [Paper](https://arxiv.org/abs/2610.15790)
+   - [Paper](https://doi.org/10.1016/j.softx.2026.103321)
    - [Website](https://www.ill.eu/en/for-ill-users/software-and-scientific-tools/software-scientific-tools/magpie/)
    - [Code Repository](https://github.com/ILLGrenoble/magpie)
    - Takin
